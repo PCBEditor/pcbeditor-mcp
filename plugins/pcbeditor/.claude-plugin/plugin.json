@@ -1,7 +1,8 @@
 {
   "name": "pcbeditor",
-  "version": "1.3.10",
-  "description": "Connects Claude Code to PCBEditor's hosted MCP server: design, route, check, review and export manufacturable PCBs from plain language.",
+  "displayName": "PCBEditor",
+  "version": "1.3.11",
+  "description": "Design, route, check, review and export manufacturable PCBs from plain language, through PCBEditor's hosted MCP server.",
   "author": {
     "name": "PCBEditor",
     "url": "https://pcbeditor.com"
