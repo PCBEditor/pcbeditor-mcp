@@ -9,5 +9,6 @@
   "homepage": "https://pcbeditor.com/mcp",
   "repository": "https://github.com/PCBEditor/pcbeditor-mcp",
   "license": "MIT",
+  "privacyPolicyUrl": "https://pcbeditor.com/privacy",
   "keywords": ["pcb", "electronics", "kicad", "gerber", "eda", "mcp"]
 }

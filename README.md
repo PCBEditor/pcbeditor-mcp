@@ -93,6 +93,23 @@ Start Gemini CLI and run `/mcp auth pcbeditor` to sign in.
 
 Create the token in PCBEditor under Profile → AI tools.
 
+### Cline
+
+MCP Servers → Configure → `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "pcbeditor": {
+      "type": "streamableHttp",
+      "url": "https://mcp.pcbeditor.com/mcp"
+    }
+  }
+}
+```
+
+Cline opens the sign-in in your browser. Step-by-step notes for agents: [llms-install.md](llms-install.md).
+
 ### VS Code with GitHub Copilot
 
 `.vscode/mcp.json`:
