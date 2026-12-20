@@ -1,4 +1,6 @@
 # PCBEditor MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pcbeditor-pcbeditor-mcp-c0b3d128/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pcbeditor-pcbeditor-mcp-c0b3d128)
+
 
 Design, route, check and export manufacturable printed circuit boards from the AI tool you already use.
 PCBEditor is a hosted (remote) MCP server: add one URL, sign in, and ask for a board in plain language.
